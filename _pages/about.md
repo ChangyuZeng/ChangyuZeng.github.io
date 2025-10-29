@@ -116,7 +116,8 @@ My research focuses on **self-supervised learning**, **3D vision**, and **multim
 
 ## ✉️ Contact
 - 📧 Email: [Zcy990406@outlook.com](mailto:Zcy990406@outlook.com)
-- 🔗 GitHub: [hupeiyu21](https://github.com/hupeiyu21)
-- 🔗 LinkedIn: [changyu-zeng](https://www.linkedin.com/in/changyu-zeng/)
+<!-- - 🔗 GitHub: [hupeiyu21](https://github.com/) 
+- 🔗 LinkedIn: [changyu-zeng]([https://www.linkedin.com/in/changyu-zeng/](https://www.linkedin.com/in/%E7%95%85%E5%AE%87-%E6%9B%BE-7b20a638b/))
+-->
 
 
