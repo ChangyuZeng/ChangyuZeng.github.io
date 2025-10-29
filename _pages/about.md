@@ -1,3 +1,4 @@
+<!--
 ---
 permalink: /
 title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
@@ -54,3 +55,76 @@ Example: editing a Markdown file for a talk
 For more info
 ------
 More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+-->
+
+
+---
+layout: archive
+title: "About Me"
+permalink: /about/
+author_profile: true
+---
+
+## 👋 About Me
+I am **Changyu Zeng**, a Ph.D. student in Computer Science and Software Engineering at **University of Liverpool**.  
+My research focuses on **self-supervised learning**, **3D vision**, and **multimodal large language model**.
+
+---
+
+## 🎓 Education
+
+- **Ph.D. in Computer Science and Software Engineering**,  
+  University of Liverpool, UK (Dec 2021 – Present)
+
+- **B.Eng. in Mechatronics and Robotic Systems**,  
+  University of Liverpool, UK (Sep 2017 – Jun 2021, *First-Class Honors*)
+
+---
+
+## 📝 Publications
+
+**Journal Papers**
+1. *Self-supervised learning for point cloud data: A survey.*  
+   *Expert Systems with Applications* (JCR Q1, CCF C).
+
+**Conference Papers**
+1. *NUMINA: A Natural Understanding Benchmark for Multi-dimensional Intelligence and Numerical Reasoning Abilities.*  
+   *EMNLP 2025 Findings* (CORE A*, CCF B).
+
+2. *Ftc-former: Fuzzy token clustering transformer for image classification.*  
+   *ECAI 2025* (CORE A, CCF B).
+
+3. *Monotcm: Semantic-depth fusion transformer for monocular 3D object detection.*  
+   *ICONIP 2024* (CORE B, CCF C).
+
+4. *Self-supervised learning for point clouds through multi-crop mutual prediction.*  
+   *PRML 2023.*
+
+5. *Causal unstructured pruning in linear networks using effective information.*  
+   *CyberC 2022.*
+
+**Under Review**
+- *Core: Contrast and Reconstruction Combination Self-Supervised Point Cloud Representation Learning.*  
+  *Expert Systems with Applications.*
+
+- *MEUR: A Benchmark for Evaluating Vision-Language Models on Multimodal Event Understanding and Reasoning.*  
+  *LREC 2026.*
+
+---
+
+## 💼 Internship Experience
+
+- **Hardware Engineer**, Shanghai Baoyi Can Manufacturing Co., Ltd. (Jun – Aug 2020)  
+  - Monitored production line parameters and optimized process efficiency.
+
+- **Hardware & Software Engineer**, Quanzhou Weibo Industrial Robot Research Co., Ltd. (Jun – Aug 2019)  
+  - Led robotic arm assembly and control system optimization.
+
+---
+
+## ✉️ Contact
+- 📧 Email: [Zcy990406@outlook.com](mailto:Zcy990406@outlook.com)
+- 🔗 GitHub: [hupeiyu21](https://github.com/hupeiyu21)
+- 🔗 LinkedIn: [changyu-zeng](https://www.linkedin.com/in/changyu-zeng/)
+
+
