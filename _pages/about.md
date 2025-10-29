@@ -84,31 +84,23 @@ My research focuses on **self-supervised learning**, **3D vision**, and **multim
 ## 📝 Publications
 
 **Journal Papers**
-1. *Self-supervised learning for point cloud data: A survey.*  
-   *Expert Systems with Applications* (JCR Q1, CCF C).
+1. **Changyu Zeng**, Wei Wang ,Anh Nguyen, Jimin Xiao, Yutao Yue. *Self-supervised learning for point cloud data: A survey. Expert Systems with Applications* (*ESWA*, JCR Q1, CCF C), 2024, 237: 121354.
 
 **Conference Papers**
-1. *NUMINA: A Natural Understanding Benchmark for Multi-dimensional Intelligence and Numerical Reasoning Abilities.*  
-   *EMNLP 2025 Findings* (CORE A*, CCF B).
+1.  **Changyu Zeng**, Yifan Wang ,Zimu Wang, Wei Wang, Zhengni Yang, Muyi Bao, Jiming Xiao, Ahn Nguyen, Yutao Yue.  *NUMINA: A Natural Understanding Benchmark for Multi-dimensional Intelligence and Numerical Reasoning Abilities.* *The 2025 Conference on Empirical Methods in Natural Language Processing* (*EMNLP 2025 Findings*, CORE A*, CCF B). 
 
-2. *Ftc-former: Fuzzy token clustering transformer for image classification.*  
-   *ECAI 2025* (CORE A, CCF B).
+2. Muyi Bao*, **Changyu Zeng***, Yifan Wang, Zhengni Yang, Zimu Wang, Guangliang Cheng, Jun Qi, Wei Wang. *Ftcformer: Fuzzy token clustering transformer for image classification*. *28th European Conference on Artificial Intelligence* (*ECAI 2025*, CORE A, CCF B).
 
-3. *Monotcm: Semantic-depth fusion transformer for monocular 3D object detection.*  
-   *ICONIP 2024* (CORE B, CCF C).
+3. **Changyu Zeng**, Zimu Wang, Jimin Xiao, Anh Nguyen, Kaizhu Huang, Wei Wang, Yutao Yue. *Monotcm: Semantic-depth fusion transformer for monocular 3d object detection with token clustering and merging*. *International Conference on Neural Information Processing* (*ICONlP 2024*, CORE B, CCF C).
 
-4. *Self-supervised learning for point clouds through multi-crop mutual prediction.*  
-   *PRML 2023.*
+4. **Changyu Zeng**, Wei Wang, Jimin Xiao, Anh Nguyen, Yutao Yue. *Self-supervised learning for point clouds through multi-crop mutual prediction*. *2023 IEEE 4th International Conference on Pattern Recognition and Machine Learning* (*PRML 2023*).
 
-5. *Causal unstructured pruning in linear networks using effective information.*  
-   *CyberC 2022.*
+5. **Changyu Zeng**, Li Liu, Haocheng Zhao, Yu Zhang, Wei Wang, Ning Cai, Yutao Yue. *Causal unstructured pruning in linear networks using effective information*. *2022 International Conference on Cyber-Enabled Distributed Computing and Knowledge Discovery* (*CyberC 2022*).
 
 **Under Review**
-- *Core: Contrast and Reconstruction Combination Self-Supervised Point Cloud Representation Learning.*  
-  *Expert Systems with Applications.*
+- **Changyu Zeng**, Jimin Xiao, Anh Nguyen, Xuming Hu, Wei Wang, Yutao Yue. *Core: Contrast and Reconstruction Combination Self-Supervised Point Cloud Representation Learning*. *Expert Systems with Applications* (*ESWA*, JCR Q1, CCF C).
 
-- *MEUR: A Benchmark for Evaluating Vision-Language Models on Multimodal Event Understanding and Reasoning.*  
-  *LREC 2026.*
+- Zimu Wang, Yuqi Wang, Tong Chen, **Changyu Zeng**, Hongbin Na, Qi Chen, Qiufeng Wang, Anh Nguyen, Ling Chen, Jionglong Su, Haiyang Zhang, Wei Wang. *MEUR: A Benchmark for Evaluating Vision-Language Models on Multimodal Event Understanding and Reasoning*. *The Fifteenth Language Resources and Evaluation Conference* (*LREC 2026*, CORE B). 
 
 ---
 
